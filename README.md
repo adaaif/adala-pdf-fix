@@ -28,7 +28,7 @@ avec Poppler et avec Ghostscript.
 |---|---|---|
 | 19 novembre 2026 | 121 fichiers arabes du portail, dont 120 ont du texte | 120 sur 120 : 71 183 mots retournés sur 845 872 (8,4 %) |
 | 7 décembre 2026 | les mêmes 121 fichiers | tous encore servis à l'octet près, donc inchangés |
-| 7 décembre 2026 | les 14 fichiers arabes faits avec Word et publiés du 30 novembre au 7 décembre | 14 sur 14 : 4 035 mots retournés sur 48 478 (8,3 %) |
+| 7 décembre 2026 | les 14 fichiers arabes faits avec Word et mis en ligne du 30 novembre au 7 décembre | 14 sur 14 : 4 035 mots retournés sur 48 478 (8,3 %) |
 
 ## La cause
 
