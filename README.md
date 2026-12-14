@@ -29,6 +29,8 @@ avec Poppler et avec Ghostscript.
 | 19 novembre 2026 | 121 fichiers arabes du portail, dont 120 ont du texte | 120 sur 120 : 71 183 mots retournés sur 845 872 (8,4 %) |
 | 7 décembre 2026 | les mêmes 121 fichiers | tous encore servis à l'octet près, donc inchangés |
 | 7 décembre 2026 | les 14 fichiers arabes faits avec Word et mis en ligne du 30 novembre au 7 décembre | 14 sur 14 : 4 035 mots retournés sur 48 478 (8,3 %) |
+| 14 décembre 2026 | les mêmes 121 fichiers | toujours servis à l'octet près, donc inchangés |
+| 14 décembre 2026 | les 10 fichiers arabes mis en ligne depuis, du 7 au 9 décembre | 10 sur 10 : 15 997 mots retournés sur 185 105 (8,6 %) |
 
 ## La cause
 
@@ -64,6 +66,9 @@ sans risque.
 - **7 décembre 2026, 15 fichiers** (les 14 ci-dessus et un rapport fait avec InDesign, qui a le même défaut). Les
   séquences qui n'existent pas en arabe (« األ », « اإل », « اآل », « اال ») passent de 5 373 à 1, les « لا »
   lus de 106 à 5 656, et les 45 pages comparées sont identiques. Les 15 fichiers sont traités en moins d'une seconde.
+- **14 décembre 2026, 10 fichiers** (neuf faits avec Word, et le rapport de la Cour des comptes pour 2025-2026, 411
+  pages, écrit par PDFium). Les mêmes séquences passent de 9 805 à 0, les « لا » lus de 480 à 9 500, et les 465 pages
+  sont identiques au pixel près. Dans le rapport de la Cour des comptes, « خلال » passe de 0 résultat à 799.
 
 ### Ce qui n'a pas été essayé
 
